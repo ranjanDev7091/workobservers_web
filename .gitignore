@@ -28,3 +28,8 @@ migrate_working_dir/
 # VS Code which you may wish to be included in version control, so this line
 # is commented out by default.
 #.vscode/
+
+# Ignored videos
+web/videos/ai_video.mp4
+web/videos/hrms_video.mp4
+
