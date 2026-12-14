@@ -2,6 +2,7 @@ import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 
 import '../constants/theme.dart';
+import 'embedded_counter.dart';
 
 class Counter extends StatefulComponent {
   const Counter({super.key});
@@ -31,6 +32,12 @@ class CounterState extends State<Counter> {
           [.text('+')],
         ),
       ]),
+      EmbeddedCounter(
+        count: count,
+        onChange: (value) {
+          setState(() => count = value);
+        },
+      ),
     ]);
   }
 

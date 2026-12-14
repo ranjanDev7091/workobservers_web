@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://reospark.com/sitemap.xml
